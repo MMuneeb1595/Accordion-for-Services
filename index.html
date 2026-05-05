@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — TechCraft Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Instrument+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="eyebrow">What We Do</div>
+    <h1>Services Built for<br /><em>Real Results</em></h1>
+    <p class="subtitle">
+      From pixel-perfect interfaces to intelligent automation — we craft digital products that move your business forward.
+    </p>
+  </header>
+
+  <div class="services-wrapper">
+
+    <!-- ─── DESKTOP TABS ─── -->
+    <div class="tabs-layout" role="tablist" aria-label="Services">
+
+      <nav class="tab-nav">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="web" aria-controls="panel-web">
+          <div class="tab-icon">🌐</div>
+          <div class="tab-label">
+            <span>Web Development</span>
+            <span>Scalable web apps</span>
+          </div>
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="mobile" aria-controls="panel-mobile">
+          <div class="tab-icon">📱</div>
+          <div class="tab-label">
+            <span>Mobile Apps</span>
+            <span>iOS & Android</span>
+          </div>
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="ai" aria-controls="panel-ai">
+          <div class="tab-icon">🤖</div>
+          <div class="tab-label">
+            <span>AI Solutions</span>
+            <span>LLMs & integrations</span>
+          </div>
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="automation" aria-controls="panel-automation">
+          <div class="tab-icon">⚡</div>
+          <div class="tab-label">
+            <span>Python Automation</span>
+            <span>Scripts & pipelines</span>
+          </div>
+        </button>
+      </nav>
+
+      <div class="tab-panels">
+
+        <!-- Web Dev -->
+        <div class="tab-panel active" id="panel-web" role="tabpanel">
+          <div class="panel-header">
+            <div class="panel-icon">🌐</div>
+            <div class="panel-meta">
+              <div class="panel-tag">Full-Stack</div>
+              <h2>Web Development</h2>
+              <p>End-to-end web solutions — from landing pages to complex SaaS platforms.</p>
+            </div>
+          </div>
+          <p class="panel-description">
+            We build fast, scalable, and accessible web applications using modern frameworks. Whether you need a marketing site, a data-intensive dashboard, or a full-blown SaaS product — we design and engineer it with performance and maintainability in mind.
+          </p>
+          <div class="features-grid">
+            <div class="feature-item">React & Next.js apps</div>
+            <div class="feature-item">REST & GraphQL APIs</div>
+            <div class="feature-item">Database design</div>
+            <div class="feature-item">Auth & security</div>
+            <div class="feature-item">CMS integration</div>
+            <div class="feature-item">Performance optimization</div>
+            <div class="feature-item">SEO & accessibility</div>
+            <div class="feature-item">Cloud deployment</div>
+          </div>
+          <div class="stat-badges">
+            <div class="stat-badge"><span class="val">120+</span><span class="lbl">Projects</span></div>
+            <div class="stat-badge"><span class="val">99%</span><span class="lbl">Uptime</span></div>
+            <div class="stat-badge"><span class="val">&lt;1.5s</span><span class="lbl">Load Time</span></div>
+          </div>
+          <div class="cta-row" style="margin-top:1.75rem;">
+            <a href="#" class="btn-primary">Start a Project →</a>
+            <a href="#" class="btn-ghost">View Portfolio</a>
+          </div>
+        </div>
+
+        <!-- Mobile -->
+        <div class="tab-panel" id="panel-mobile" role="tabpanel">
+          <div class="panel-header">
+            <div class="panel-icon">📱</div>
+            <div class="panel-meta">
+              <div class="panel-tag">Cross-Platform</div>
+              <h2>Mobile App Development</h2>
+              <p>Native-quality apps for iOS and Android from a single codebase.</p>
+            </div>
+          </div>
+          <p class="panel-description">
+            We craft beautiful, performant mobile applications using React Native and Flutter. Our apps feel native, load instantly, and scale with your user base. From MVP to production — we've shipped apps in fintech, healthcare, e-commerce, and more.
+          </p>
+          <div class="features-grid">
+            <div class="feature-item">React Native & Flutter</div>
+            <div class="feature-item">Offline-first design</div>
+            <div class="feature-item">Push notifications</div>
+            <div class="feature-item">App Store publishing</div>
+            <div class="feature-item">In-app payments</div>
+            <div class="feature-item">Analytics integration</div>
+            <div class="feature-item">Deep linking</div>
+            <div class="feature-item">OTA updates</div>
+          </div>
+          <div class="stat-badges">
+            <div class="stat-badge"><span class="val">60+</span><span class="lbl">Apps Live</span></div>
+            <div class="stat-badge"><span class="val">4.8★</span><span class="lbl">Avg Rating</span></div>
+            <div class="stat-badge"><span class="val">2M+</span><span class="lbl">Users</span></div>
+          </div>
+          <div class="cta-row" style="margin-top:1.75rem;">
+            <a href="#" class="btn-primary">Start a Project →</a>
+            <a href="#" class="btn-ghost">See Case Studies</a>
+          </div>
+        </div>
+
+        <!-- AI -->
+        <div class="tab-panel" id="panel-ai" role="tabpanel">
+          <div class="panel-header">
+            <div class="panel-icon">🤖</div>
+            <div class="panel-meta">
+              <div class="panel-tag">AI & LLMs</div>
+              <h2>AI Solutions</h2>
+              <p>Practical AI integrations that solve real business problems.</p>
+            </div>
+          </div>
+          <p class="panel-description">
+            We build AI-powered products using the latest models from Anthropic, OpenAI, and open-source ecosystems. From RAG pipelines to autonomous agents — we don't build demos, we deploy production-grade AI systems that work reliably at scale.
+          </p>
+          <div class="features-grid">
+            <div class="feature-item">LLM integration & RAG</div>
+            <div class="feature-item">Custom AI agents</div>
+            <div class="feature-item">Fine-tuning & evals</div>
+            <div class="feature-item">Document Q&A</div>
+            <div class="feature-item">AI-powered search</div>
+            <div class="feature-item">Computer vision</div>
+            <div class="feature-item">Prompt engineering</div>
+            <div class="feature-item">Model benchmarking</div>
+          </div>
+          <div class="stat-badges">
+            <div class="stat-badge"><span class="val">40+</span><span class="lbl">AI Products</span></div>
+            <div class="stat-badge"><span class="val">85%</span><span class="lbl">Cost Saved</span></div>
+            <div class="stat-badge"><span class="val">10×</span><span class="lbl">Speed Gain</span></div>
+          </div>
+          <div class="cta-row" style="margin-top:1.75rem;">
+            <a href="#" class="btn-primary">Get an AI Audit →</a>
+            <a href="#" class="btn-ghost">Learn More</a>
+          </div>
+        </div>
+
+        <!-- Automation -->
+        <div class="tab-panel" id="panel-automation" role="tabpanel">
+          <div class="panel-header">
+            <div class="panel-icon">⚡</div>
+            <div class="panel-meta">
+              <div class="panel-tag">Automation</div>
+              <h2>Python Automation</h2>
+              <p>Eliminate repetitive work with smart scripts and data pipelines.</p>
+            </div>
+          </div>
+          <p class="panel-description">
+            We automate the workflows that drain your team's time — web scraping, data processing, report generation, API orchestration, and more. Clean, well-documented Python code that's easy to maintain and extend as your needs grow.
+          </p>
+          <div class="features-grid">
+            <div class="feature-item">Web scraping & crawling</div>
+            <div class="feature-item">ETL pipelines</div>
+            <div class="feature-item">Report automation</div>
+            <div class="feature-item">API integrations</div>
+            <div class="feature-item">Scheduled jobs</div>
+            <div class="feature-item">Data cleaning</div>
+            <div class="feature-item">Email & Slack bots</div>
+            <div class="feature-item">PDF & Excel automation</div>
+          </div>
+          <div class="stat-badges">
+            <div class="stat-badge"><span class="val">200+</span><span class="lbl">Scripts Built</span></div>
+            <div class="stat-badge"><span class="val">40h</span><span class="lbl">Avg Saved/wk</span></div>
+            <div class="stat-badge"><span class="val">100%</span><span class="lbl">Documented</span></div>
+          </div>
+          <div class="cta-row" style="margin-top:1.75rem;">
+            <a href="#" class="btn-primary">Automate My Workflow →</a>
+            <a href="#" class="btn-ghost">See Examples</a>
+          </div>
+        </div>
+
+      </div><!-- /tab-panels -->
+    </div><!-- /tabs-layout -->
+
+    <!-- ─── MOBILE ACCORDION ─── -->
+    <div class="accordion-layout" aria-label="Services">
+
+      <!-- Web Dev -->
+      <div class="accordion-item open" data-acc="web">
+        <button class="accordion-trigger" aria-expanded="true">
+          <div class="acc-icon">🌐</div>
+          <span class="acc-title">Web Development</span>
+          <div class="accordion-arrow">
+            <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-body-inner">
+            <p class="accordion-desc">We build fast, scalable web applications from landing pages to complex SaaS platforms — with performance and maintainability at the core.</p>
+            <div class="accordion-features">
+              <div class="acc-feature">React & Next.js apps</div>
+              <div class="acc-feature">REST & GraphQL APIs</div>
+              <div class="acc-feature">Database design</div>
+              <div class="acc-feature">Cloud deployment</div>
+              <div class="acc-feature">SEO & accessibility</div>
+              <div class="acc-feature">Auth & security</div>
+            </div>
+            <div class="acc-stats">
+              <div class="acc-stat"><span class="v">120+</span><span class="l">Projects</span></div>
+              <div class="acc-stat"><span class="v">99%</span><span class="l">Uptime</span></div>
+              <div class="acc-stat"><span class="v">&lt;1.5s</span><span class="l">Load Time</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile -->
+      <div class="accordion-item" data-acc="mobile">
+        <button class="accordion-trigger" aria-expanded="false">
+          <div class="acc-icon">📱</div>
+          <span class="acc-title">Mobile App Development</span>
+          <div class="accordion-arrow">
+            <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-body-inner">
+            <p class="accordion-desc">Native-quality iOS & Android apps from a single codebase. We've shipped apps in fintech, healthcare, e-commerce, and more.</p>
+            <div class="accordion-features">
+              <div class="acc-feature">React Native & Flutter</div>
+              <div class="acc-feature">App Store publishing</div>
+              <div class="acc-feature">Push notifications</div>
+              <div class="acc-feature">In-app payments</div>
+              <div class="acc-feature">Offline-first design</div>
+              <div class="acc-feature">OTA updates</div>
+            </div>
+            <div class="acc-stats">
+              <div class="acc-stat"><span class="v">60+</span><span class="l">Apps Live</span></div>
+              <div class="acc-stat"><span class="v">4.8★</span><span class="l">Rating</span></div>
+              <div class="acc-stat"><span class="v">2M+</span><span class="l">Users</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI -->
+      <div class="accordion-item" data-acc="ai">
+        <button class="accordion-trigger" aria-expanded="false">
+          <div class="acc-icon">🤖</div>
+          <span class="acc-title">AI Solutions</span>
+          <div class="accordion-arrow">
+            <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-body-inner">
+            <p class="accordion-desc">Production-grade AI systems using LLMs, RAG pipelines, and autonomous agents — built to work reliably at scale, not just in demos.</p>
+            <div class="accordion-features">
+              <div class="acc-feature">LLM integration & RAG</div>
+              <div class="acc-feature">Custom AI agents</div>
+              <div class="acc-feature">Document Q&A</div>
+              <div class="acc-feature">Computer vision</div>
+              <div class="acc-feature">Fine-tuning & evals</div>
+              <div class="acc-feature">Prompt engineering</div>
+            </div>
+            <div class="acc-stats">
+              <div class="acc-stat"><span class="v">40+</span><span class="l">Products</span></div>
+              <div class="acc-stat"><span class="v">85%</span><span class="l">Cost Saved</span></div>
+              <div class="acc-stat"><span class="v">10×</span><span class="l">Faster</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Automation -->
+      <div class="accordion-item" data-acc="automation">
+        <button class="accordion-trigger" aria-expanded="false">
+          <div class="acc-icon">⚡</div>
+          <span class="acc-title">Python Automation</span>
+          <div class="accordion-arrow">
+            <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-body-inner">
+            <p class="accordion-desc">Eliminate repetitive work — web scraping, ETL pipelines, report generation, and API orchestration in clean, documented Python.</p>
+            <div class="accordion-features">
+              <div class="acc-feature">Web scraping</div>
+              <div class="acc-feature">ETL pipelines</div>
+              <div class="acc-feature">Report automation</div>
+              <div class="acc-feature">Email & Slack bots</div>
+              <div class="acc-feature">Scheduled jobs</div>
+              <div class="acc-feature">PDF & Excel automation</div>
+            </div>
+            <div class="acc-stats">
+              <div class="acc-stat"><span class="v">200+</span><span class="l">Scripts</span></div>
+              <div class="acc-stat"><span class="v">40h</span><span class="l">Saved/wk</span></div>
+              <div class="acc-stat"><span class="v">100%</span><span class="l">Documented</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /accordion-layout -->
+  </div><!-- /services-wrapper -->
+
+  <div class="bottom-strip">
+    <div class="trust-logos">
+      <span>Trusted by 80+ clients</span>
+      <span class="dot-sep">·</span>
+      <span>5-star rated</span>
+      <span class="dot-sep">·</span>
+      <span>Since 2019</span>
+    </div>
+    <a href="#" class="btn-primary" style="font-size:0.85rem; padding: 10px 20px;">View All Services →</a>
+  </div>
+
+  <script>
+    // ─── TABS ───
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.tab;
+
+        tabBtns.forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+
+        tabPanels.forEach(p => p.classList.remove('active'));
+
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        const panel = document.getElementById('panel-' + target);
+        if (panel) panel.classList.add('active');
+
+        // Update URL hash for deep linking
+        history.replaceState(null, '', '#' + target);
+      });
+    });
+
+    // Deep link on load
+    const hash = location.hash.replace('#', '');
+    if (hash) {
+      const targetBtn = document.querySelector('[data-tab="' + hash + '"]');
+      if (targetBtn) targetBtn.click();
+    }
+
+    // ─── ACCORDION ───
+    const accItems = document.querySelectorAll('.accordion-item');
+
+    // Set initial heights
+    accItems.forEach(item => {
+      const body = item.querySelector('.accordion-body');
+      const inner = item.querySelector('.accordion-body-inner');
+      if (item.classList.contains('open')) {
+        body.style.maxHeight = inner.scrollHeight + 'px';
+      }
+    });
+
+    accItems.forEach(item => {
+      const trigger = item.querySelector('.accordion-trigger');
+      const body = item.querySelector('.accordion-body');
+      const inner = item.querySelector('.accordion-body-inner');
+
+      trigger.addEventListener('click', () => {
+        const isOpen = item.classList.contains('open');
+
+        // Close all
+        accItems.forEach(i => {
+          i.classList.remove('open');
+          i.querySelector('.accordion-body').style.maxHeight = '0';
+          i.querySelector('.accordion-trigger').setAttribute('aria-expanded', 'false');
+        });
+
+        // If wasn't open, open it
+        if (!isOpen) {
+          item.classList.add('open');
+          body.style.maxHeight = inner.scrollHeight + 'px';
+          trigger.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // ─── KEYBOARD NAV for tabs ───
+    const tabList = document.querySelector('[role="tablist"]');
+    if (tabList) {
+      tabList.addEventListener('keydown', e => {
+        const btns = [...tabBtns];
+        const idx = btns.indexOf(document.activeElement);
+        if (e.key === 'ArrowDown' && idx < btns.length - 1) {
+          e.preventDefault();
+          btns[idx + 1].focus();
+          btns[idx + 1].click();
+        }
+        if (e.key === 'ArrowUp' && idx > 0) {
+          e.preventDefault();
+          btns[idx - 1].focus();
+          btns[idx - 1].click();
+        }
+        if (e.key === 'Home') { e.preventDefault(); btns[0].focus(); btns[0].click(); }
+        if (e.key === 'End') { e.preventDefault(); btns[btns.length-1].focus(); btns[btns.length-1].click(); }
+      });
+    }
+  </script>
+
+</body>
+</html>
